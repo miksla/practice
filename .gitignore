@@ -1,0 +1,12 @@
+Документы/
+/*.docx
+__pycache__/
+*.dcu
+*.dll
+*.exe
+*.res
+*.local
+*.identcache
+__history/
+Win32/
+Win64/
